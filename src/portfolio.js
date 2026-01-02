@@ -7,13 +7,13 @@ const settings = {
 
 //SEO Related settings
 const seo = {
-  title: "Ashutosh's Portfolio",
+  title: "Mithilesh Kumar's Portfolio",
   description:
     "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
   og: {
-    title: "Ashutosh Hathidara Portfolio",
+    title: "Mithilesh Kumar Portfolio",
     type: "website",
-    url: "http://ashutoshhathidara.com/",
+    url: "https://github.com/mithileshfdb",
   },
 };
 
@@ -25,24 +25,24 @@ const greeting = {
   subTitle:
     "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
   resumeLink:
-    "https://drive.google.com/file/d/1bXRknv_h-XI_3CQ3SGPteGODtvEb7YvI/view?usp=sharing",
-  portfolio_repository: "https://github.com/ashutosh1919/masterPortfolio",
-  githubProfile: "https://github.com/ashutosh1919",
+    "#",
+  portfolio_repository: "https://github.com/mithileshfdb/masterPortfolio",
+  githubProfile: "https://github.com/mithileshfdb",
 };
 
 const socialMediaLinks = [
   /* Your Social Media Link */
-  // github: "https://github.com/ashutosh1919",
-  // linkedin: "https://www.linkedin.com/in/ashutosh-hathidara-88710b138/",
-  // gmail: "ashutoshhathidara98@gmail.com",
-  // gitlab: "https://gitlab.com/ashutoshhathidara98",
-  // facebook: "https://www.facebook.com/laymanbrother.19/",
-  // twitter: "https://twitter.com/ashutosh_1919",
-  // instagram: "https://www.instagram.com/layman_brother/"
+  // github: "https://github.com/mithileshfdb",
+  // linkedin: "https://www.linkedin.com/in/mithilesh8j/",
+  // gmail: "mithilesh.backend@gmail.com",
+  // gitlab: "https://gitlab.com/mithileshfdb",
+  // facebook: "https://www.facebook.com/mithileshfdb/",
+  // twitter: "https://twitter.com/mithileshfdb",
+  // instagram: "https://www.instagram.com/mithileshfdb"
 
   {
     name: "Github",
-    link: "https://github.com/backenddeveloper8j",
+    link: "https://github.com/mithileshfdb",
     fontAwesomeIcon: "fa-github", // Reference https://fontawesome.com/icons/github?style=brands
     backgroundColor: "#181717", // Reference https://simpleicons.org/?q=github
   },

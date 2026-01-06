@@ -52,7 +52,11 @@ class SkillSection extends Component {
                         <p
                           key={i}
                           className="subTitle skills-text"
-                          style={{ color: theme.secondaryText }}
+                          style={{
+                            color: theme.secondaryText,
+                            fontSize: "15px",
+                            margin: "3px 3px",
+                          }}
                         >
                           {skillSentence}
                         </p>
